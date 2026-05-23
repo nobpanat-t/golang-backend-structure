@@ -1,0 +1,7 @@
+.env
+.env.*
+*.log
+run.*
+.vscode
+
+internal/infrastructure/persistence/postgres/meter_water_repository_impl.go

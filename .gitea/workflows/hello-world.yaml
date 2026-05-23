@@ -1,0 +1,16 @@
+name: Gitea Actions Demo
+run-name: Testing Runner by ${{ gitea.actor }}
+on:
+  push:
+    tags:
+      - "release-*"
+
+jobs:
+  check-system:
+    runs-on: go-latest
+    steps:
+      - name: Check Hardware Info
+        run: |
+          echo "สวัสดี ตอนนี้กำลังรันงานบน Raspberry Pi 5 อยู่"
+          uname -a
+          df -h
